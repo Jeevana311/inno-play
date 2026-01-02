@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dti",
+    "title": "Design Thinking & Innovation",
+    "questions": [
+      {
+        "question": "What is the first step in Design Thinking?",
+        "options": ["Prototype", "Empathize", "Test", "Ideate"],
+        "correct": 1,
+        "explanation": "Empathize is the first step - understanding users and their needs."
+      },
+      {
+        "question": "Which mindset is crucial for innovation?",
+        "options": ["Fixed mindset", "Growth mindset", "Critical mindset", "Passive mindset"],
+        "correct": 1,
+        "explanation": "A growth mindset embraces challenges and sees failure as learning opportunities."
+      },
+      {
+        "question": "What does \"ideate\" mean in design thinking?",
+        "options": ["Test solutions", "Generate ideas", "Define problems", "Create prototypes"],
+        "correct": 1,
+        "explanation": "Ideation is the creative process of generating many potential solutions."
+      },
+      {
+        "question": "Why is prototyping important?",
+        "options": ["It's the final product", "It tests ideas quickly and cheaply", "It replaces planning", "It's optional"],
+        "correct": 1,
+        "explanation": "Prototyping allows quick, low-cost testing of ideas before full development."
+      },
+      {
+        "question": "What is empathy in design thinking?",
+        "options": ["Feeling sorry for users", "Understanding users' perspectives and needs", "Agreeing with everyone", "Avoiding conflict"],
+        "correct": 1,
+        "explanation": "Empathy means deeply understanding users' experiences, needs, and motivations."
+      }
+    ]
+  }
+]
